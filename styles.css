@@ -5,6 +5,7 @@
 header {
     background: #1F2937;
     color: white;
+    min-height: 365px;
 }
 
 ul {
@@ -12,12 +13,19 @@ ul {
     justify-content: space-between;
     padding: 0px;
     gap: 15px;
-    margin-top: -30px;
+    margin-top: -15px;
+    padding-right: 200px;
 }
 
 img {
     display: block;
-    padding-right: 50px;
+    max-width: 100%;
+    height: auto;
+}
+
+.first-pic {
+    width: 50px; 
+    padding-left: 140px;
 }
 
 
@@ -26,6 +34,7 @@ a {
     list-style: none;
     text-decoration: none;
     color: white;
+    font-size: 22px;
 
 }
 
@@ -38,12 +47,16 @@ a {
     padding-bottom: 0;
 }
 
+.description img {
+    width: 300px;
+}
+
 .description {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 150px;
+    padding: 300px;
     padding-top: 0;
     padding-bottom: 0;
 }
@@ -56,5 +69,71 @@ a {
 
 h1, p, 
 button {
-    margin: 0px;
+    margin: 2px;
 }
+
+.body {
+    margin-top: 100px;
+    border: 3px solid rgb(118, 118, 217);
+    border-radius: 15px;
+    padding: 10px;
+    max-width: 250px;
+    height: auto;
+}
+
+.second,
+.second p {
+    color: black;
+}
+
+.second p {
+    display: flex;
+    max-width: 128px;
+    flex-wrap: wrap;
+    font-weight: lighter;
+    font-size: 15px;
+}
+
+.second h1 {
+    justify-content: center;
+    text-align: center;
+    padding-top: 30px;
+
+}
+
+.second ul {
+    justify-content: center;
+    gap: 60px;
+    padding-right: 0;
+}
+
+.second li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.quote-container {
+    background: lightgrey;
+    display: flex;
+    flex-direction: column;
+    height: 365px;
+    align-items: center;
+    justify-content: center;
+    font-weight: lighter;
+}
+
+.quote-container p {
+    max-width: 500px;
+    font-size: 26px;
+}
+
+#customer {
+    align-self: center;
+    font-size: 16px;
+    margin-top: 15px;
+    margin-left: 200px;
+    font-weight: 700;
+}
+
